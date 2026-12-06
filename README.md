@@ -184,9 +184,7 @@ A fully functional calculator built in vanilla JavaScript, focused on DOM manipu
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Arhanabdullah&theme=github_dark&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4&chart_color=89B4FA&border_color=313244&animation=fade"/> <br><br>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Arhanabdullah&theme=github_dark&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4&chart_color=A6E3A1&border_color=313244&animation=fade"/> <br><br>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Arhanabdullah&theme=github_dark&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4&icon_color=F38BA8&border_color=313244&animation=fade"/><br><br>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Arhanabdullah&theme=0)](https://git-wrapped.com/profiles/Arhanabdullah)
 
 </div>
 
