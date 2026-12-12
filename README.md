@@ -68,7 +68,7 @@ OPEN_TO  : Remote Software Development Internships
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" />
 
 </div>
 
