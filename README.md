@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=CBA6F7&background=1E1E2E00&center=true&vCenter=true&width=680&lines=%24+whoami;Arhan+Abdullah+%E2%80%94+Full-Stack+Developer;%24+stack+--list;React+%C2%B7+Node+%C2%B7+Express+%C2%B7+MongoDB;%24+status;Building+Arabico+%7C+Open+to+internships" alt="Typing SVG" />
 
 <br/>
+<br/>
 
 <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-CBA6F7?style=flat-square&labelColor=1E1E2E"/>
 <img src="https://img.shields.io/badge/Techno%20India%20University-Kolkata-89B4FA?style=flat-square&labelColor=1E1E2E"/>
