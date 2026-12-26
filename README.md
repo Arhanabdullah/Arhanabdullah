@@ -34,7 +34,8 @@
 <img src="https://img.shields.io/github/stars/Arhanabdullah?style=for-the-badge&color=89B4FA&labelColor=1E1E2E&label=Stars"/>
 
 </div>
-
+<a href="https://buildersof.tech/u/arhanabdullah/?utm_source=readme"><img src="https://buildersof.tech/u/arhanabdullah/badge.png" alt="#10 at TIU on GitHub. Builders of TIU, Techno India University" width="260"></a>
+<br>
 ---
 
 ### `~/about`
